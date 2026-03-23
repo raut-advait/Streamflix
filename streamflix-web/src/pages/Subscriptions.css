@@ -1,0 +1,295 @@
+.subscriptions-page {
+  min-height: 100vh;
+  padding-top: 72px;
+  padding-bottom: 60px;
+}
+
+.subscriptions-container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.subscriptions-title {
+  font-size: var(--text-4xl);
+  color: var(--accent-red);
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+/* Current Plan Banner */
+.current-plan-banner {
+  background: linear-gradient(
+    135deg,
+    rgba(245, 197, 24, 0.1) 0%,
+    rgba(245, 197, 24, 0.05) 100%
+  );
+  border: 2px solid var(--accent-gold);
+  border-radius: 12px;
+  padding: 32px;
+  margin-bottom: 60px;
+  box-shadow: 0 0 30px rgba(245, 197, 24, 0.2);
+}
+
+.current-plan-info {
+  margin-bottom: 16px;
+}
+
+.current-plan-label {
+  font-size: 1rem;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.current-plan-details {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.plan-name-badge {
+  padding: 8px 20px;
+  background: var(--accent-gold);
+  color: var(--bg-primary);
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 1.125rem;
+  font-family: var(--font-body);
+}
+
+.plan-price-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-family: var(--font-display);
+}
+
+.plan-expiry {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.current-plan-note {
+  padding-top: 16px;
+  border-top: 1px solid rgba(245, 197, 24, 0.3);
+}
+
+.current-plan-note p {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Plans Section */
+.plans-section {
+  margin-bottom: 60px;
+}
+
+.plans-section .section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+/* Family Section */
+.family-section {
+  padding: 48px;
+  background: var(--bg-card);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.family-section .section-header {
+  margin-bottom: 24px;
+}
+
+.family-hint {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  margin-bottom: 28px;
+  padding: 16px;
+  background: var(--bg-elevated);
+  border-radius: 8px;
+}
+
+.family-members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.family-member-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: var(--bg-elevated);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+
+.family-member-item:hover {
+  border-color: var(--accent-red);
+  background: var(--bg-surface);
+}
+
+.member-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--accent-red);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.125rem;
+  flex-shrink: 0;
+}
+
+.member-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.member-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.member-email {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.btn-remove-member {
+  padding: 8px 20px;
+  background: transparent;
+  border: 2px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-remove-member:hover {
+  border-color: #ff4444;
+  color: #ff4444;
+  background: rgba(255, 68, 68, 0.1);
+}
+
+.add-member-form {
+  display: flex;
+  gap: 12px;
+}
+
+.add-member-input {
+  flex: 1;
+  padding: 12px 16px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  font-size: 1rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.add-member-input:focus {
+  outline: none;
+  border-color: var(--accent-red);
+  box-shadow: 0 0 0 2px var(--accent-glow);
+}
+
+.btn-add-member {
+  padding: 12px 24px;
+  background: var(--accent-red);
+  border: none;
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.btn-add-member:hover {
+  background: var(--accent-red-hover);
+  box-shadow: 0 0 20px var(--accent-glow);
+}
+
+@media (min-width: 768px) {
+  .subscriptions-page {
+    padding-top: 84px;
+  }
+
+  .subscriptions-container {
+    padding: 0 24px;
+  }
+
+  .subscriptions-title {
+    margin-bottom: 40px;
+  }
+
+  .plans-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .family-section {
+    padding: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .plans-grid {
+    gap: 24px;
+  }
+
+  .subscriptions-container {
+    max-width: 900px;
+    padding: 0 24px;
+  }
+
+  .plans-grid .plan-card.popular {
+    min-height: calc(100% + 16px);
+  }
+}
+
+@media (max-width: 767px) {
+  .current-plan-banner {
+    padding: 20px;
+  }
+
+  .family-section {
+    padding: 24px 16px;
+  }
+
+  .family-member-item {
+    flex-wrap: wrap;
+  }
+
+  .add-member-form {
+    flex-direction: column;
+  }
+
+  .btn-add-member {
+    width: 100%;
+  }
+}

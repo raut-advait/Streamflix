@@ -1,0 +1,114 @@
+.content-row {
+  margin-bottom: 48px;
+}
+
+.content-row-title {
+  margin-bottom: 16px;
+  padding-left: 16px;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+}
+
+.content-row-scroll {
+  position: relative;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  padding: 0 16px;
+}
+
+.content-row-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.content-row-items {
+  display: flex;
+  gap: 12px;
+  padding-bottom: 16px;
+}
+
+.content-row-items .content-card {
+  flex: 0 0 clamp(120px, 40vw, 160px);
+  min-width: clamp(120px, 40vw, 160px);
+}
+
+@media (min-width: 768px) {
+  .content-row-title {
+    padding-left: 24px;
+    font-size: var(--text-2xl);
+    letter-spacing: 2px;
+  }
+
+  .content-row-scroll {
+    padding: 0 24px;
+  }
+
+  .content-row-items {
+    gap: 14px;
+  }
+
+  .content-row-items .content-card {
+    flex: 0 0 clamp(150px, 22vw, 200px);
+    min-width: clamp(150px, 22vw, 200px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .content-row-title {
+    padding-left: 48px;
+  }
+
+  .content-row-scroll {
+    padding: 0 48px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--bg-elevated) transparent;
+  }
+
+  .content-row-scroll::-webkit-scrollbar {
+    display: block;
+    height: 6px;
+  }
+
+  .content-row-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .content-row-scroll::-webkit-scrollbar-thumb {
+    background: var(--bg-elevated);
+    border-radius: 3px;
+  }
+
+  .content-row-scroll::before,
+  .content-row-scroll::after {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-secondary);
+    font-size: 1.4rem;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  .content-row-scroll::before {
+    content: '‹';
+    left: 16px;
+  }
+
+  .content-row-scroll::after {
+    content: '›';
+    right: 16px;
+  }
+
+  .content-row-scroll:hover::before,
+  .content-row-scroll:hover::after {
+    opacity: 1;
+  }
+
+  .content-row-items .content-card {
+    flex: 0 0 clamp(180px, 14vw, 220px);
+    min-width: clamp(180px, 14vw, 220px);
+  }
+}

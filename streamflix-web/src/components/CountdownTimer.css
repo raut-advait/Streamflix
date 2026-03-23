@@ -1,0 +1,58 @@
+.countdown-timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.countdown-timer.live {
+  background: var(--accent-red);
+  color: var(--text-primary);
+}
+
+.countdown-timer.soon {
+  background: rgba(229, 9, 20, 0.2);
+  color: var(--accent-red);
+  border: 1px solid var(--accent-red);
+}
+
+.countdown-timer.countdown {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(1.2);
+  }
+}
+
+.countdown-time {
+  font-weight: 700;
+  margin-left: 4px;
+}
+
+/* Compact version for cards */
+.countdown-timer.compact {
+  padding: 4px 12px;
+  font-size: 0.75rem;
+}

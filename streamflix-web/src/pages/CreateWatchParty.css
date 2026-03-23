@@ -1,0 +1,257 @@
+.create-party-page {
+  min-height: 100vh;
+  padding-top: 72px;
+  padding-bottom: 60px;
+  background: var(--bg-primary);
+}
+
+.create-party-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.create-party-title {
+  font-size: var(--text-4xl);
+  color: var(--accent-red);
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.create-party-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.create-party-layout > * {
+  min-width: 0;
+}
+
+.party-form-section,
+.party-preview-section {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.party-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.form-label {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.party-form input,
+.party-form textarea,
+.party-form select {
+  padding: 12px 16px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  font-size: 1rem;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  transition: all 0.3s ease;
+}
+
+.party-form input:focus,
+.party-form textarea:focus,
+.party-form select:focus {
+  outline: none;
+  border-color: var(--accent-red);
+  box-shadow: 0 0 0 2px var(--accent-glow);
+}
+
+.party-form input.error,
+.party-form textarea.error,
+.party-form select.error {
+  border-color: #ff4444;
+}
+
+.error-message {
+  font-size: 0.8125rem;
+  color: #ff4444;
+  margin-top: 4px;
+}
+
+.party-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.party-form select {
+  cursor: pointer;
+}
+
+/* Privacy Cards */
+.privacy-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.privacy-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 16px;
+  background: var(--bg-elevated);
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.privacy-card input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.privacy-card:hover {
+  border-color: var(--accent-red);
+  background: var(--bg-surface);
+}
+
+.privacy-card.selected {
+  border-color: var(--accent-red);
+  background: rgba(229, 9, 20, 0.1);
+  box-shadow: 0 0 15px var(--accent-glow);
+}
+
+.privacy-icon {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.privacy-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.privacy-card.selected .privacy-label {
+  color: var(--accent-red);
+}
+
+.btn-submit-party {
+  width: 100%;
+  padding: 16px 32px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  background: var(--accent-red);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+  box-shadow: 0 0 20px var(--accent-glow);
+  letter-spacing: 0.5px;
+  font-family: var(--font-body);
+}
+
+.btn-submit-party:hover {
+  background: var(--accent-red-hover);
+  box-shadow: 0 0 30px var(--accent-glow);
+  transform: translateY(-2px);
+}
+
+/* Preview Section */
+.party-preview-section {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .create-party-page {
+    padding-top: 84px;
+  }
+
+  .create-party-container {
+    padding: 0 24px;
+    max-width: 860px;
+  }
+
+  .party-form {
+    padding: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .create-party-container {
+    max-width: 1400px;
+    padding: 0 40px;
+  }
+
+  .create-party-layout {
+    grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+    gap: 40px;
+    align-items: start;
+  }
+
+  .party-preview-section {
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 96px;
+    height: fit-content;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+  }
+}
+
+@media (min-width: 1280px) {
+  .create-party-layout {
+    grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+    gap: 48px;
+  }
+}
+
+@media (max-width: 480px) {
+  .create-party-title {
+    font-size: 1.75rem;
+  }
+
+  .party-form {
+    padding: 20px;
+  }
+
+  .privacy-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .form-label {
+    font-size: 0.875rem;
+  }
+}
